@@ -149,7 +149,7 @@ class X3DPanel
          case "error":
          case "debug":
          {
-            console [message .command] (... message .args);
+            console [message .command] (message .args);
             this .#outputChannel [message .command] (message .args);
             break;
          }

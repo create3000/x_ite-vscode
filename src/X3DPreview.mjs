@@ -240,7 +240,7 @@ class X3DPreview
 
             toggle ();
 
-            timeSensor .getField ("isActive") .addFieldCallback (this, toggle);
+            timeSensor .addFieldCallback (this, "isActive", toggle);
          }
       }
 
@@ -298,7 +298,7 @@ class X3DPreview
             button .removeClass ("unselected") .addClass ("selected");
          };
 
-         materialVariants .getField ("whichChoice") .addFieldCallback (this, selectVariant);
+         materialVariants .addFieldCallback (this, "whichChoice", selectVariant);
 
          selectVariant ();
       }
